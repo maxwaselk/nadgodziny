@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nadgodziny</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f172a">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+<header><h1>⏱️ Nadgodziny</h1></header>
+<main id="screen-list" class="screen active"></main>
+<main id="screen-chart" class="screen"></main>
+<button class="fab" onclick="toggleForm()">＋</button>
+<div id="modal" class="modal hidden">
+<div class="modal-content">
+<h2>Dodaj</h2>
+<input type="date" id="date">
+<input type="number" id="hours" placeholder="Godziny">
+<button onclick="addEntry()">Zapisz</button>
+</div>
+</div>
+<nav>
+<button onclick="showScreen('list')">📅</button>
+<button onclick="showScreen('chart')">📊</button>
+<button onclick="exportToExcel()">📁</button>
+</nav>
+<script type="module" src="app.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+navigator.serviceWorker.register("sw.js");
+}
+</script>
+</body>
+</html>
