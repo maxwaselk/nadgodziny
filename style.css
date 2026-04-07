@@ -15,7 +15,7 @@ h1{background:linear-gradient(90deg,#38bdf8,#6366f1);-webkit-background-clip:tex
 nav{position:fixed;bottom:0;width:100%;display:flex;background:#020617;}
 nav button{flex:1;padding:15px;background:none;border:none;color:white;font-size:18px;}
 
-/* MODAL FIX */
+/* MODAL */
 .modal{
 position:fixed;
 inset:0;
@@ -50,4 +50,28 @@ transition:0.35s cubic-bezier(0.22,1,0.36,1);
 transform:translateY(0);
 }
 
-input,button{width:100%;margin-top:10px;padding:12px;border-radius:10px;border:none;}
+/* STICKY BUTTON FIX */
+.modal-actions{
+position:sticky;
+bottom:0;
+background:#1e293b;
+padding-top:10px;
+}
+
+.modal-actions button{
+width:100%;
+padding:16px;
+font-size:16px;
+background:#38bdf8;
+color:black;
+font-weight:bold;
+}
+
+input{
+width:100%;
+margin-top:10px;
+padding:12px;
+border-radius:10px;
+border:none;
+font-size:16px;
+}

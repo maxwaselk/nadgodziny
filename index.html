@@ -18,12 +18,16 @@
 <button class="fab" onclick="toggleForm()">＋</button>
 
 <div id="modal" class="modal hidden">
-<div class="modal-content">
-<h2>Dodaj nadgodziny</h2>
-<input type="date" id="date">
-<input type="number" id="hours" placeholder="Godziny">
-<button onclick="addEntry()">Zapisz</button>
-</div>
+  <div class="modal-content">
+    <h2>Dodaj nadgodziny</h2>
+
+    <input type="date" id="date">
+    <input type="number" id="hours" placeholder="Godziny">
+
+    <div class="modal-actions">
+        <button onclick="addEntry()">➕ Dodaj nadgodziny</button>
+    </div>
+  </div>
 </div>
 
 <nav>
